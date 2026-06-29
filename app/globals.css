@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/*
+  EdgeStack palette. One theme (dark), one accent.
+  ink      = warm near-black base (no pure #000)
+  panel    = slightly lifted surface for tinted sections
+  bone     = primary off-white text (no pure #fff)
+  mute     = secondary text / hairlines
+  accent   = single champagne accent, used sparingly on key marks only
+*/
+@theme {
+  --color-ink: #0c0a09;
+  --color-panel: #141110;
+  --color-line: #2e2523;
+  --color-bone: #faf9f6;
+  --color-mute: #a8a29e;
+  --color-faint: #78716c;
+  --color-accent: #f97316;
+  --color-accent-soft: #ffedd5;
+  --color-copper: #c2410c;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --font-serif: var(--font-serif), ui-serif, Georgia, serif;
+}
+
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+body {
+  background-color: #080605;
+  color: var(--color-bone);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: var(--color-accent);
+  color: #0c0a09;
+}
+
+/* Fixed, pointer-events-none grain for depth. Never on a scrolling container. */
+.grain {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Thin top progress hairline that reads as a premium frame, not decoration. */
+.frame-line {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    color-mix(in srgb, var(--color-accent) 60%, transparent),
+    transparent
+  );
+}
