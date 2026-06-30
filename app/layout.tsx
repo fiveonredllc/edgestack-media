@@ -16,7 +16,12 @@ export const metadata: Metadata = {
   description:
     "EdgeStack is an invitation-only affiliate network connecting proven media buyers with premium offers. Access is by referral.",
   icons: {
-    icon: "/favicon.png",
+    icon: [
+      { url: "/favicon.png", type: "image/png" },
+      { url: "/icon.png", type: "image/png" },
+    ],
+    shortcut: "/favicon.ico",
+    apple: "/favicon.png",
   },
   openGraph: {
     title: "EdgeStack",
