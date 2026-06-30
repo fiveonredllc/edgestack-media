@@ -33,8 +33,20 @@ export function VideoBackground() {
 
     const handleLoadedMetadata = () => {
       try {
-        if (videoRef.current) {
-          videoRef.current.currentTime = 0;
+        const video = videoRef.current;
+        if (video) {
+          video.currentTime = 0;
+          // Force a play/pause sequence to initialize the hardware decoder on iOS/mobile
+          const playPromise = video.play();
+          if (playPromise !== undefined) {
+            playPromise
+              .then(() => {
+                video.pause();
+              })
+              .catch(() => {
+                // Ignore autoplay policies blocks
+              });
+          }
         }
       } catch (e) {
         // ignore
@@ -66,6 +78,9 @@ export function VideoBackground() {
         preload="auto"
         muted
         playsInline
+        autoPlay
+        loop
+        poster="/bg-rocket.png"
         className="w-full h-full object-cover object-center scale-[1.01]"
         style={{
           WebkitMaskImage: "radial-gradient(circle, rgba(0,0,0,1) 40%, rgba(0,0,0,0) 80%)",
