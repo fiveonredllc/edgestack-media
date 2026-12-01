@@ -19,9 +19,8 @@ export function Credibility() {
               <p className="max-w-[58ch] text-[17px] leading-relaxed text-mute sm:text-[18.5px] font-light">
                 Demand comes from two sources: media we run in-house on properties we
                 own, and a referred network of external publishers held to the same
-                qualification and consent standards. Performance-driven at our core, we
-                optimize for what happens after the click: qualified leads, retained cases
-                and long-term customer value, rather than top-of-funnel volume. Advertisers
+                qualification and consent standards. We optimize for what happens after the
+                click: qualified leads, retained clients, and long-term value. Advertisers
                 scale with confidence knowing every source is vetted and every lead is
                 qualified before it reaches them.
               </p>

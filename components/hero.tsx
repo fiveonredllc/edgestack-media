@@ -27,7 +27,7 @@ export function Hero() {
         {/* Pill Alert Capsule */}
         <Reveal delay={0.14}>
           <div className="mt-10 inline-flex items-center rounded-full border border-accent/25 bg-accent/5 px-4 py-1.5 text-[13.5px] font-semibold uppercase tracking-wider text-accent shadow-[0_0_15px_rgba(249,115,22,0.1)]">
-            By referral only
+            By invitation only
           </div>
         </Reveal>
       </div>

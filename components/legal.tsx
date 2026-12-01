@@ -9,7 +9,12 @@ const PILLARS: Pillar[] = [
   {
     title: "Screened to your intake criteria",
     body:
-      "Every claimant is qualified against the criteria your firm sets: accident date, injuries and treatment, fault, insurance, and current representation. Claimants who do not meet them never reach your intake team.",
+      "Every inquiry is checked against the objective criteria your firm sets: accident date, injury and treatment, fault as indicated by the claimant, insurance, and current representation. Inquiries that don't meet them never reach your team.",
+  },
+  {
+    title: "Retainer-ready intake",
+    body:
+      "For firms that opt in, our intake team follows your scripts and criteria and presents your firm's retainer agreement for e-signature. Your attorneys review and accept every matter.",
   },
   {
     title: "Consent you can prove",
@@ -19,12 +24,12 @@ const PILLARS: Pillar[] = [
   {
     title: "Exclusive, real-time delivery",
     body:
-      "Qualified leads and signed cases post to your CRM or intake desk the moment they clear screening. They are delivered to one firm and never resold.",
+      "Qualified leads post to your CRM or intake desk in real time. Retained matters arrive with the signed agreement, consent record, and intake notes. They are delivered to one firm and never resold.",
   },
   {
-    title: "Flat pricing, independent of outcome",
+    title: "Fixed pricing, agreed in advance",
     body:
-      "Per-lead and per-case pricing with clear return terms. Our fee is a marketing cost, never a share of any recovery, so the engagement stays inside your ethics rules.",
+      "Per-lead or per-retained-matter pricing with clear return terms. Our fee is for marketing and intake services. It is never a share of legal fees or any recovery.",
   },
 ];
 
@@ -37,7 +42,7 @@ export function Legal() {
             <Reveal>
               <p className="text-[15px] font-medium text-accent uppercase tracking-wider">For law firms</p>
               <h2 className="mt-5 text-[2.2rem] font-serif font-light leading-[1.12] tracking-tight text-bone sm:text-[3rem] text-balance">
-                Qualified leads and signed cases, delivered to your intake
+                Qualified leads and retained clients, delivered to your intake.
               </h2>
               <div className="frame-line mt-8 h-px w-24 bg-accent/50" />
             </Reveal>
@@ -46,12 +51,10 @@ export function Legal() {
           <div className="lg:col-span-7">
             <Reveal delay={0.1}>
               <p className="max-w-[58ch] text-[17px] leading-relaxed text-mute sm:text-[18.5px] font-light">
-                EdgeStack specializes in legal lead generation. We own and operate the
-                consumer properties, run the media in-house and through vetted external
-                publishers, screen every claimant, document consent, and deliver qualified
-                leads and retained cases to your firm. Motor vehicle
-                accident is our lead practice area, with additional practice areas available
-                on request.
+                EdgeStack specializes in legal marketing and intake support. We run consumer
+                media in-house and through vetted publishers, document consent at every
+                touchpoint, and support your intake from first inquiry through your firm&apos;s
+                retainer.
               </p>
             </Reveal>
             <Reveal delay={0.16}>
@@ -64,7 +67,11 @@ export function Legal() {
 
         <div className="mt-16 grid grid-cols-1 gap-4 sm:grid-cols-2">
           {PILLARS.map((pillar, i) => (
-            <Reveal key={pillar.title} delay={0.06 * i}>
+            <Reveal
+              key={pillar.title}
+              delay={0.06 * i}
+              className={i === PILLARS.length - 1 && PILLARS.length % 2 === 1 ? "sm:col-span-2" : undefined}
+            >
               <article className="flex h-full flex-col rounded-2xl border border-line/60 bg-panel/60 p-8 sm:p-10">
                 <span className="h-px w-10 bg-accent/70" aria-hidden="true" />
                 <h3 className="mt-6 text-[1.35rem] font-serif font-light tracking-tight text-bone">
