@@ -14,7 +14,7 @@ const instrumentSerif = Instrument_Serif({
 export const metadata: Metadata = {
   title: "EdgeStack Media | Legal Lead Generation",
   description:
-    "EdgeStack Media is a private performance network delivering qualified, consent-verified leads across legal, insurance and home services, with a specialization in legal lead generation: qualified leads and signed cases for law firms.",
+    "EdgeStack Media is a private performance network delivering qualified, consent-verified leads across legal, insurance and home services, with a specialization in legal lead generation: qualified leads and retained clients for law firms.",
   icons: {
     icon: [
       { url: "/favicon.png", type: "image/png" },
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "EdgeStack Media | Legal Lead Generation",
     description:
-      "Qualified, consent-verified leads across legal, insurance and home services. Specializing in qualified leads and signed cases for law firms. A private performance network, by referral.",
+      "Qualified, consent-verified leads across legal, insurance and home services. Specializing in qualified leads and retained clients for law firms. A private performance network, by invitation.",
     type: "website",
   },
 };

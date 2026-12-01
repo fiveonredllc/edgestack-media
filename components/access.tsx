@@ -12,12 +12,12 @@ export function Access() {
           </Reveal>
           <Reveal delay={0.06}>
             <h2 className="mx-auto max-w-[20ch] text-[2.2rem] font-serif font-light leading-[1.12] tracking-tight text-bone sm:text-[3rem]">
-              By referral only
+              By invitation only
             </h2>
           </Reveal>
           <Reveal delay={0.14}>
             <p className="mx-auto mt-6 max-w-[42ch] text-[17px] leading-relaxed text-mute sm:text-[18px]">
-              If you have been referred, please reach out via the appropriate channels. Thank you.
+              If you&apos;ve been invited, reach out to your EdgeStack representative. Thank you.
             </p>
           </Reveal>
           <Reveal delay={0.2}>

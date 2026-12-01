@@ -9,7 +9,7 @@ type Vertical = {
 const VERTICALS: Vertical[] = [
   {
     name: "Legal",
-    detail: "Motor vehicle accident and personal injury. Qualified leads and signed cases for law firms.",
+    detail: "Motor vehicle accident and personal injury. Qualified leads and retained-client programs for law firms.",
     featured: true,
   },
   {
