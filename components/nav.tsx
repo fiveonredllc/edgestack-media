@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 
 const LINKS = [
+  { label: "For Law Firms", href: "#legal" },
   { label: "For Affiliates", href: "#affiliates" },
   { label: "For Advertisers", href: "#advertisers" },
 ];

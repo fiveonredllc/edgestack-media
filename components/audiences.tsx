@@ -21,9 +21,9 @@ const PANELS: Panel[] = [
   {
     id: "advertisers",
     kicker: "For advertisers",
-    lead: "Traffic you can scale on.",
+    lead: "Demand you can scale on.",
     points: [
-      "Reliable, high-quality traffic matched to your business.",
+      "Qualified, consent-documented leads matched to your intake or sales criteria.",
       "Vetted media buyers with a real track record.",
       "Performance you can measure, from teams who optimize for it.",
     ],

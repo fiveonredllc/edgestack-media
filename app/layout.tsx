@@ -12,9 +12,9 @@ const instrumentSerif = Instrument_Serif({
 });
 
 export const metadata: Metadata = {
-  title: "EdgeStack | A private affiliate network",
+  title: "EdgeStack Media | Legal Lead Generation",
   description:
-    "EdgeStack is an invitation-only affiliate network connecting proven media buyers with premium offers. Access is by referral.",
+    "EdgeStack Media is a private performance network delivering qualified, consent-verified leads across legal, insurance and home services, with a specialization in legal lead generation: qualified leads and signed cases for law firms.",
   icons: {
     icon: [
       { url: "/favicon.png", type: "image/png" },
@@ -24,9 +24,9 @@ export const metadata: Metadata = {
     apple: "/favicon.png",
   },
   openGraph: {
-    title: "EdgeStack",
+    title: "EdgeStack Media | Legal Lead Generation",
     description:
-      "A private affiliate network connecting proven media buyers with premium offers. Access is by referral.",
+      "Qualified, consent-verified leads across legal, insurance and home services. Specializing in qualified leads and signed cases for law firms. A private performance network, by referral.",
     type: "website",
   },
 };
