@@ -20,6 +20,12 @@ export function Access() {
               If you have been referred, please reach out via the appropriate channels. Thank you.
             </p>
           </Reveal>
+          <Reveal delay={0.2}>
+            <p className="mx-auto mt-6 max-w-[46ch] text-[15px] leading-relaxed text-faint">
+              Law firms evaluating a lead or case program: your EdgeStack representative can
+              walk you through qualification criteria, delivery, consent documentation and pricing.
+            </p>
+          </Reveal>
         </div>
       </div>
     </section>

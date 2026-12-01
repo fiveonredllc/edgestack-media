@@ -18,8 +18,9 @@ export function Hero() {
 
         {/* Subhead */}
         <Reveal delay={0.06}>
-          <p className="mt-8 max-w-[50ch] text-[16px] sm:text-[18px] leading-relaxed text-bone/90 font-sans mx-auto text-balance font-light">
-            Private network providing premium traffic to premium offers.
+          <p className="mt-8 max-w-[56ch] text-[16px] sm:text-[18px] leading-relaxed text-bone/90 font-sans mx-auto text-balance font-light">
+            A private performance network delivering qualified, consent-verified leads
+            across regulated consumer verticals. Specializing in legal and insurance.
           </p>
         </Reveal>
 

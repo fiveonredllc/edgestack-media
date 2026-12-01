@@ -17,11 +17,13 @@ export function Credibility() {
           <div className="lg:col-span-7">
             <Reveal delay={0.1}>
               <p className="max-w-[58ch] text-[17px] leading-relaxed text-mute sm:text-[18.5px] font-light">
-                We operate exclusively by referrals to ensure network integrity.
-                Performance-driven at our core, we optimize our traffic for deeper-funnel
-                performance and long-term customer value, rather than just delivering
-                top-of-funnel access. Advertisers scale with confidence knowing their
-                budgets are managed by experienced and trusted media buyers.
+                Demand comes from two sources: media we run in-house on properties we
+                own, and a referred network of external publishers held to the same
+                qualification and consent standards. Performance-driven at our core, we
+                optimize for what happens after the click: qualified leads, retained cases
+                and long-term customer value, rather than top-of-funnel volume. Advertisers
+                scale with confidence knowing every source is vetted and every lead is
+                qualified before it reaches them.
               </p>
             </Reveal>
           </div>

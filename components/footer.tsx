@@ -9,8 +9,9 @@ export function Footer() {
             <div className="flex items-center">
               <Image src="/logo2.png" alt="EdgeStack Logo" width={140} height={35} className="h-8 w-auto object-contain" />
             </div>
-            <p className="mt-3 max-w-[34ch] text-[14px] leading-relaxed text-faint">
-              A private affiliate network. Access by referral.
+            <p className="mt-3 max-w-[40ch] text-[14px] leading-relaxed text-faint">
+              A private performance network across legal, insurance and home services,
+              specializing in legal lead generation. Access by referral.
             </p>
           </div>
 
