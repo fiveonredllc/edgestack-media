@@ -1,6 +1,7 @@
 import { Nav } from "@/components/nav";
 import { Hero } from "@/components/hero";
 import { Legal } from "@/components/legal";
+import { Sourcing } from "@/components/sourcing";
 import { Verticals } from "@/components/verticals";
 import { Credibility } from "@/components/credibility";
 import { Audiences } from "@/components/audiences";
@@ -19,6 +20,7 @@ export default function Page() {
         <main className="relative z-10 bg-transparent">
           <Hero />
           <Legal />
+          <Sourcing />
           <Verticals />
           <Credibility />
           <Audiences />

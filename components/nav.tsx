@@ -5,6 +5,7 @@ import Image from "next/image";
 
 const LINKS = [
   { label: "For Law Firms", href: "#legal" },
+  { label: "Sourcing & Compliance", href: "#sourcing" },
   { label: "For Affiliates", href: "#affiliates" },
   { label: "For Advertisers", href: "#advertisers" },
 ];
